@@ -12,11 +12,14 @@ class Solution {
             else negative.add(nums[i]);
         }
 
+        int pos = 0;
+        int neg = 0;
+
         for(int i = 0; i < n; i++){
             if(i % 2 == 0){
-                res[i] = positive.remove(0);
+                res[i] = positive.get(pos++);
             }else{
-                res[i] = negative.remove(0);
+                res[i] = negative.get(neg++);
             }
         }
 
